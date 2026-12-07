@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <script defer src="script.js"></script>
+    <style>
+        body {
+            background: url('background.png') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: rgba(0, 0, 0, 0.7);
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .login-container {
+            max-width: 400px;
+            margin: 50px auto;
+            border-radius: 15px;
+            padding: 50px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background-color: dodgerblue;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .login-box button:hover {
+            background-color: #1e90ff;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">
+            <img src="logo.png" alt="SkillBridge Logo">
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="job-listings.html">Job Listings</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="apply.html">Apply</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html" class="btn">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <div class="login-container">
+        <form class="login-box" method="post" action="#">
+            <h2>Login</h2>
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" class="form-control" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+            <p id="msg" style="color:#ff9800;font-weight:bold"></p>
+            <p>Don't have an account? <a href="signup.html" style="color:dodgerblue">Sign Up</a></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+document.querySelector('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('msg').textContent = 'Accounts are not available yet. This site is hosted statically, so login needs a backend service.';
+});
+</script>
+</body>
+</html>

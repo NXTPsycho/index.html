@@ -3,32 +3,32 @@
   from { opacity: 0; }
   to { opacity: 1; }
 }
-.fade-in { animation: fadeIn 1s ease-in-out; }
+.fade-in { animation: fadeIn 1s ease-in-out both; }
 
 /* Slide Up */
 @keyframes slideUp {
   from { transform: translateY(30px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
-.slide-up { animation: slideUp 0.8s ease-in-out; }
+.slide-up { animation: slideUp 0.8s ease-in-out both; }
 
 /* Slide In Left */
 @keyframes slideInLeft {
   from { transform: translateX(-100%); opacity: 0; }
   to { transform: translateX(0); opacity: 1; }
 }
-.slide-in-left { animation: slideInLeft 1s ease-in-out; }
+.slide-in-left { animation: slideInLeft 1s ease-in-out both; }
 
 /* Slide In Right */
 @keyframes slideInRight {
   from { transform: translateX(100%); opacity: 0; }
   to { transform: translateX(0); opacity: 1; }
 }
-.slide-in-right { animation: slideInRight 1s ease-in-out; }
+.slide-in-right { animation: slideInRight 1s ease-in-out both; }
 
 /* Zoom In */
 @keyframes zoomIn {
   from { transform: scale(0.8); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
 }
-.zoom-in { animation: zoomIn 1s ease-in-out; }
+.zoom-in { animation: zoomIn 1s ease-in-out both; }

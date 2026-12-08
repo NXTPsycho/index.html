@@ -118,7 +118,7 @@ body {
 
 /* Updated styles for all pages */
 body {
-  background: url('/mnt/data/background.png') no-repeat center center fixed;
+  background: url('background.png') no-repeat center center fixed;
   background-size: cover;
   font-family: Arial, sans-serif;
   margin: 0;
@@ -228,32 +228,6 @@ button {
 button:hover {
   transform: translateY(-3px);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-}
-
-/* Fade-In Animation for Sections */
-.fade-in {
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeIn 1s ease-out forwards;
-}
-
-@keyframes fadeIn {
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Background Styling */
-body {
-  margin: 0;
-  padding: 0;
-  height: 100vh;
-  background: url('background.png') no-repeat center center/cover;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
 }
 
 /* Navigation Bar */
@@ -377,4 +351,67 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+/* ===== Layout fixes ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { overflow-x: hidden; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: url('background.png') no-repeat center center fixed;
+  background-size: cover;
+  background-color: #26152a;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; }
+
+/* Navigation: sticks to the top, never wider than the window */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 5% !important;
+}
+
+nav img { height: 60px; width: auto; display: block; }
+
+nav ul, nav .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 0;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li { margin: 0 12px !important; display: block; }
+nav ul li a { font-size: 16px; white-space: nowrap; }
+
+.container { padding-top: 20px; }
+
+.hero { min-height: 40vh; padding: 60px 5%; justify-content: center; text-align: center; }
+
+.box-container .box {
+  width: min(400px, 100%);
+  height: auto;
+  min-height: 200px;
+}
+
+.login-box { max-width: 100%; }
+
+@media (max-width: 800px) {
+  nav { justify-content: center; }
+  nav ul, nav .nav-links { justify-content: center; }
+  nav ul li { margin: 0 8px !important; }
+  .hero { flex-direction: column; padding: 40px 5%; }
+  .hero-text { max-width: 100%; }
+  .hero-image img { width: 100%; }
+  .login-container { width: auto; max-width: 90%; }
 }
